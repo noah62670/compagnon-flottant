@@ -20,7 +20,7 @@ jobs:
       - name: Extraire le projet
         run: |
           unzip -o compagnon_flottant_android.zip -d projet
-          cp -a projet/compagnon_flottant_android/. .
+          cp -a projet/. .
       - name: Construire APK
         run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
